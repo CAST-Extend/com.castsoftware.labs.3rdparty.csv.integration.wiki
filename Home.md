@@ -55,6 +55,20 @@ Files generated:
 1. Master Files
 The rules are all contributing to a custom Technical Criteria **"Secure Coding - XXXXXX "**.
 
-## Limitations & potential evolutions
+# Limitations & potential evolutions
 
-list the "TODO:" in the Python module **generatesMetamodelAndMasterFilesFromCSV.py**
+## Limitations
+
+* all QR have same parent TC
+* all QR have same scope
+* all QR are of type scopeID/propID
+* MasterFindingName must have no space. It is used direct to generate the propertyName, as well as Rule title.
+* more to be listed...
+
+
+## Potential evolutions
+
+* list the "TODO:" in the Python module **generatesMetamodelAndMasterFilesFromCSV.py**
+* run Master File compiler after Master Files generation, to produce the AdgConfigData.xml
+* Generate the ADG .pck file refering the AdgConfigData.xml
+* provide more samples (FxCop, PHPmd, Sonatype,..)
