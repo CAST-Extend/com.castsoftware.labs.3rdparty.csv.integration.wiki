@@ -18,9 +18,11 @@ This extension is compatible with the following DBMS servers (hosting the Analys
 
 | CAST AIP release       | CSS2 | Oracle | Microsoft |
 | -----------------------|:----:|:------:|:--------: |
-| All supported releases |   ![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png)  |    ![Not Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/error.png)   |    ![Not Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/error.png)    | 
+| All supported releases |   ![Supported](https://github.com/CAST-Extend/com.castsoftware.labs.3rdparty.csv.integration/blob/master/check.png)  |    ![Not Supported](https://github.com/CAST-Extend/com.castsoftware.labs.3rdparty.csv.integration/blob/master/error.png)   |    ![Not Supported](https://github.com/CAST-Extend/com.castsoftware.labs.3rdparty.csv.integration/blob/master/error.png)    | 
 
-This compatibility is linked to the availability of the SQL procedure defining a custom set, for all file types (inheriting from category APM Sources). So the availability to other RDBMS is just a matter of porting this SQL function to PL/SQL or T-SQL.
+This compatibility is linked to the availability of the SQL procedure defining a custom set, for all file types (inheriting from category **APM Sources**). So the availability to other RDBMS is just a matter of porting this SQL function to PL/SQL or T-SQL.
+
+The tooling, that is the generation of MetaModel.xml and Mater Files, is RDBMS agnostic.
 
 # Installation instructions
 
@@ -33,8 +35,18 @@ No specific configuration is required. The tooling is responsible to generate pa
 
 # Operation instructions
 
--**provide a CSV file** : copy it any location, and reference it with
+-**provide a CSV file** : copy it any location, and reference it with **csv_filename** variable.
 -**make sure the column names** (first line of the CSV file) match the default naming, or adapt the code for the specific column names.
+
+| Column name                          | Mandatory / Optional| Column description                               |
+| -------------------------------------|:-------------------:|:-------------------------------------------------|
+| MasterFindingName                    | M                   | Rule id (string)                                 |
+| Severity                             | O                   | Inverted to get the contribution weight          |
+| FindingDescription                   | O                   | Rule description                                 |
+| BusinessImpact                       | O                   | Violation impact = Rational                      |
+| MasterFindingRemediationInstructions | O                   | Remediation instructions to fix a violation      |
+
+
 
 # What results can you expect?
 
