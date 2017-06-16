@@ -74,6 +74,8 @@ In addition, logs are provided in Eclipse Console (mix of SDK logging and print)
 * all QR have same parent TC : The QR are all contributing to a custom Technical Criteria **"Secure Coding - 3rd party analyzers"**, with fixed ID 2103999, declared in SPECContributors.
 * all QR have same scope, with fixed ID 2103100. See IMPLQualityRules
 * all QR are of type scopeID/propID
+* techno filters are generated for all standard techno, as of 8.2. This exclude technos from UA profiles.
+** if added, an additional techno would make the requirement to deploy also the corresponding extension.
 * MasterFindingName must have no space. It is used directly to generate the propertyName, as well as Rule title.
 * Need you more than 999 rules, additional file_no must be reserved in the metamodel.
 * more to be listed...
@@ -81,7 +83,7 @@ In addition, logs are provided in Eclipse Console (mix of SDK logging and print)
 
 ## Potential evolutions
 
-* list the "TODO:" in the Python module **generatesMetamodelAndMasterFilesFromCSV.py**
-* run Master File compiler automatically after Master Files generation, to produce the AdgConfigData.xml (in case no manual change is needed, to overcome the above limitations)
-* Generate the ADG .pck file referring the AdgConfigData.xml
-* provide more samples (FxCop, PHPmd, Sonatype,..)
+* **list** the "TODO:" in the Python module **generatesMetamodelAndMasterFilesFromCSV.py**
+* **run** Master File compiler automatically after Master Files generation, to produce the AdgConfigData.xml (in case no manual change is needed, to overcome the above limitations)
+* **Generate** the ADG .pck file referring the AdgConfigData.xml
+* **provide** more samples (FxCop, PHPmd, Sonatype,..)
