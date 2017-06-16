@@ -1,16 +1,17 @@
 # Introduction
 
-This extension brings tooling for third party results integration.
+This extension brings tooling for third party results integration. This is **not** a plug-and-play SDK extension.
 In general, third party tools compute quality rules and provides at least a rule name, a filename and a line number.
-The rule name is used as the property name, declared in a partial metamodel.
-An SDK extension
-
-Rules are computed by Extension SDK at application level. Violations are attached to PeopleCode objects.
+The rule name is used as the property name, declared in a partial metamodel in case of a standard technology.        
+Also, a custom quality rule, of type SetID/ProID must be installed thanks to a .pck performing a scoped import of an AdgConfigData.xml file.       
+At runtime, an SDK extension, at application level, will identify the objects in violation and decorate them with the corresponding custom property. The snapshot runs the generic procedures and set the violation as well as bookmarks for the desired objects in violation.
+A sample of such extension code, as well as installation files (.pck, custom set, ...) is provided ...as sample.
 
 # CAST AIP compatibility
 
-This extension is compatible with any version supporting Extension SDK (for the runtime part, running at application level).
-The tooling is independent of the AIP version.
+This sample extension code is compatible with any AIP version supporting Extension SDK (for the runtime part, running at application level), that is all versions starting from AIP 7.3.4.
+
+The tooling (MetaModel and Metric Tree generation) is independent of the AIP version (could work with lower versions too).
 
 # Supported DBMS servers
 
@@ -26,12 +27,14 @@ The tooling, that is the generation of MetaModel.xml and Mater Files, is RDBMS a
 
 # Installation instructions
 
-not applicable, except for the application level code.
-The tooling, located in generators folder, is designed to run interactively from Eclipse/PyDev.
+The tooling, located in **generators** folder, is designed to run interactively from Eclipse/PyDev.
+So this extension is supposed to be copied to your Eclipse workspace.
+It will be used to build another extension, specific to your needs. Only the specific extension need to be deployed to %PROGRAMDATA%\CAST\CAST\Extensions
 
 # Configuration instructions
 
-No specific configuration is required. The tooling is responsible to generate part of an extension, specific to an integration project.
+The tooling is responsible to generate part of an extension, specific to an integration project.
+The input file (.csv file) need to be adapted, and likely many other variable in the code. Most have been declared as variable, and initialized at begin of the Python module.
 
 # Operation instructions
 
@@ -62,13 +65,14 @@ The rules are all contributing to a custom Technical Criteria **"Secure Coding -
 * all QR have same parent TC
 * all QR have same scope
 * all QR are of type scopeID/propID
-* MasterFindingName must have no space. It is used direct to generate the propertyName, as well as Rule title.
+* MasterFindingName must have no space. It is used directly to generate the propertyName, as well as Rule title.
+* Need you more than 999 rules, additional file_no must be reserved in the metamodel.
 * more to be listed...
 
 
 ## Potential evolutions
 
 * list the "TODO:" in the Python module **generatesMetamodelAndMasterFilesFromCSV.py**
-* run Master File compiler after Master Files generation, to produce the AdgConfigData.xml
-* Generate the ADG .pck file refering the AdgConfigData.xml
+* run Master File compiler automatically after Master Files generation, to produce the AdgConfigData.xml (in case no manual change is needed, to overcome the above limitations)
+* Generate the ADG .pck file referring the AdgConfigData.xml
 * provide more samples (FxCop, PHPmd, Sonatype,..)
