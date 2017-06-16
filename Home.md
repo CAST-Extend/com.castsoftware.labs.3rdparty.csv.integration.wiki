@@ -31,13 +31,14 @@ The tooling, that is the generation of MetaModel.xml and Mater Files, is RDBMS a
 # Installation instructions
 
 The tooling, located in **generators** folder, is designed to run interactively from Eclipse/PyDev.
-So this extension is supposed to be copied to your Eclipse workspace.
+So this extension is supposed to be copied to your **Eclipse workspace.**
 It will be used to build another extension, specific to your needs. Only the specific extension need to be deployed to %PROGRAMDATA%\CAST\CAST\Extensions
 
 # Configuration instructions
 
 The tooling is responsible to generate part of an extension, specific to an integration project.
-The input file (.csv file) need to be adapted, and likely many other variable in the code. Most have been declared as variable, and initialized at begin of the Python module.
+The input file (.csv file) need to be adapted, and likely several other variables in the code. Most have been declared as variable, and initialized at begin of the Python module.        
+However, some hard-coded values remain here and there (pointed by TODO:  tags)
 
 # Operation instructions
 
@@ -60,11 +61,11 @@ The input file (.csv file) need to be adapted, and likely many other variable in
 
 # What results can you expect?
 
-Files generated in output folder:
+Files generated in **output** folder:
 1. Partial metamodel
 1. Master Files
 
-In addition, logs are provided in Eclipse Console (mix of SDK logging and print), with a terminating Summary.
+In addition, logs are provided in Eclipse Console (mix of SDK logging and print), with a terminating **Summary.**
 
 # Limitations & potential evolutions
 
