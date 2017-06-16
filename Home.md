@@ -53,17 +53,18 @@ The input file (.csv file) need to be adapted, and likely many other variable in
 
 # What results can you expect?
 
-Files generated:
+Files generated in output folder:
 1. Partial metamodel
 1. Master Files
-The rules are all contributing to a custom Technical Criteria **"Secure Coding - XXXXXX "**.
+
+In addition, logs are provided in Eclipse Console (mix of SDK logging and print), with a terminating Summary.
 
 # Limitations & potential evolutions
 
 ## Limitations
 
-* all QR have same parent TC
-* all QR have same scope
+* all QR have same parent TC : The QR are all contributing to a custom Technical Criteria **"Secure Coding - 3rd party analyzers"**, with fixed ID 2103999, declared in SPECContributors.
+* all QR have same scope, with fixed ID 2103100. See IMPLQualityRules
 * all QR are of type scopeID/propID
 * MasterFindingName must have no space. It is used directly to generate the propertyName, as well as Rule title.
 * Need you more than 999 rules, additional file_no must be reserved in the metamodel.
