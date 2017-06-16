@@ -1,6 +1,6 @@
 # Introduction
 
-In short, this tooling allow **quick initialization of the Master Files.**        
+In short, this tooling allow **quick initialization of the Master Files.** as well as generation of partial metamodel.xml to declare the custom properties corresponding to custom quality rules.       
 This is useful in the context of electronic and formatted specifications of numerous quality rules, which is the case of third party analyzers results integration projects.        
 
 This extension brings tooling for third party results integration. This is **not** a plug-and-play SDK extension.
