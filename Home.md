@@ -1,5 +1,8 @@
 # Introduction
 
+In short, this tooling allow **quick initialization of the Master Files.**        
+This is useful in the context of electronic and format specification for numerous quality rules, which is the case of third party analyzers results integration.        
+
 This extension brings tooling for third party results integration. This is **not** a plug-and-play SDK extension.
 In general, third party tools compute quality rules and provides at least a rule name, a filename and a line number.
 The rule name is used as the property name, declared in a partial metamodel in case of a standard technology.        
