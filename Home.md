@@ -41,8 +41,8 @@ The input file (.csv file) need to be adapted, and likely many other variable in
 -**provide a CSV file** : copy it at any location, and reference it with **csv_filename** variable.        
 -**make sure the column names** (first line of the CSV file) match the default naming described in below table, or adapt the code for the specific column names.        
 -**Run the Python Module** with Run As / Python Run.        
--**Check the log, especially the Summary at end of it.        
--**Inspect the generated files**         
+-**Check the log**, especially the **Summary** at end of it.        
+-**Inspect the generated files** in **output** folder       
 
 
 | Column name                          | Mandatory / Optional| Column description                               |
