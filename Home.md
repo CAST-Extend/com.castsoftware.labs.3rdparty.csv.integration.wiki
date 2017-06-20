@@ -71,6 +71,7 @@ In addition, logs are provided in Eclipse Console (mix of SDK logging and print)
 
 ## Limitations
 
+* generate XML file not not preserve the logical order of attributes. This is a known design issue with Python. An FR has been raised to overcomes this annoyance, see [PEP 468 -- Preserving the order of **kwargs in a function.](http://legacy.python.org/dev/peps/pep-0468/)
 * all QR have same parent TC : The QR are all contributing to a custom Technical Criteria **"Secure Coding - 3rd party analyzers"**, with fixed ID 2103999, declared in SPECContributors.
 * all QR have same scope, with fixed ID 2103100. See IMPLQualityRules
 * all QR are of type scopeID/propID
