@@ -14,9 +14,9 @@ A sample of such extension code, as well as installation files (.pck, custom set
 
 This sample extension code is compatible with any AIP version supporting Extension SDK (for the runtime part, running at application level), that is **all versions starting from AIP 7.3.4**.
 
-It requires an SDK level equal or greater than application_1_4_8 (first release with "An application level extension can now add properties to existing objects"). See https://confluence.castsoftware.com/display/PSTS/API+Upgrades.
+It requires an SDK level equal or greater than **application_1_4_8** (first release with "An application level extension can now add properties to existing objects"). See https://confluence.castsoftware.com/display/PSTS/API+Upgrades.
 The current version is shipped with cast_upgrade_1_5_7.
-It is recommended to use latest upgrade, that is, at time of writing, cast_upgrade_1_5_15.
+It is recommended to use latest upgrade, that is, at time of writing, **cast_upgrade_1_5_15**.
 
 The tooling (MetaModel and Metric Tree generation) is independent of the AIP version (could work with lower versions too).
 
