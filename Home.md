@@ -1,3 +1,5 @@
+>Warning: The Extension described in this document is delivered as-is. This Extension is made available by CAST User Community and governed by Open Source License. Please consider all necessary steps to validate and to test the Extension in your environment before using it in production.        
+The extension is published under GNU LGPL v3 open source license
 # Introduction
 
 In short, this tooling allow **quick initialization of the Master Files.** as well as generation of partial metamodel.xml to declare the custom properties corresponding to custom quality rules.       
